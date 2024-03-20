@@ -1,1 +1,2 @@
-Welcome to the electionscratchpad_KR2024 wiki!
+# 제22대 총선 (2024) 판세 그림판 Wiki Page
+
